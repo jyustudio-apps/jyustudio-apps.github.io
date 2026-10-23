@@ -49,3 +49,29 @@ footer { margin-top: 48px; color: var(--sub); font-size: 14px; }
   tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
   td:first-child { font-weight: 700; }
 }
+
+/* App 裡打開（騎跡會在 <html> 加上 in-app）：頁首、頁尾、站內導覽交給 App 的標題列 */
+.in-app header, .in-app footer, .in-app .lang, .in-app .app-hide { display: none; }
+.in-app main { padding-top: 16px; }
+
+/* 支援頁 */
+.brand { display: flex; align-items: center; gap: 14px; margin: 12px 0 0; }
+.brand img, .brand .icon { width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(135deg, #ff8a3d, #d9531a); flex: none; }
+.brand h1 { margin: 0; font-size: 24px; }
+.brand p { margin: 0; color: var(--sub); font-size: 14px; }
+.tabs { display: flex; gap: 8px; margin: 18px 0 8px; }
+.tabs button { border: 0; border-radius: 15px; padding: 5px 12px; font: inherit; font-size: 13px; font-weight: 700; background: var(--card); color: var(--sub); cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--accent); color: #14100d; }
+.faq details { border-top: 1px solid var(--line); padding: 12px 0; }
+.faq details:last-of-type { border-bottom: 1px solid var(--line); }
+.faq summary { font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--sub); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { color: var(--sub); margin: 8px 0 0; font-size: 15px; }
+.contact { background: var(--card); border-radius: 14px; padding: 14px 16px; margin-top: 20px; }
+.contact strong { display: block; }
+.contact p { margin: 4px 0 0; color: var(--sub); font-size: 15px; }
+.links { display: flex; gap: 16px; margin-top: 14px; font-size: 15px; }
+[data-lang] { display: none; }
+[data-lang].on { display: block; }
